@@ -1,5 +1,5 @@
 /// Carpeta con los CSV de origen (carpeta data del repositorio). Cambiala si clonás el repo en otra ruta.
-expression CarpetaDatos = "C:\Users\Mauro\Documents\Datos\Proyectos\Churn_Challenge\data\" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+expression CarpetaDatos = "C:\Proyectos\Churn_Challenge\data\" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
 	lineageTag: 3edf474d-2d57-5a30-83c2-fbe80606bc0d
 	queryGroup: Parámetros
 
